@@ -29,6 +29,9 @@ switch OFF for those.
 
 ## Install
 
+Get it on Greasy Fork: https://greasyfork.org/scripts/610331-gesture-inject-for-ios
+
+
 - **Safari (iOS)**: install the free
   [Userscripts](https://apps.apple.com/app/userscripts/id1463298887)
   extension, add this script, enable the extension for the site, reload.
