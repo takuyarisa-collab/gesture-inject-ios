@@ -4,6 +4,12 @@ Touch gestures for a website's own `<video>` element on iOS — no native
 fullscreen, so the gestures stay alive. Built and device-tested by
 Shion Works on Gear Browser and Safari (via the Userscripts extension).
 
+## Screenshots
+
+| Portrait | Landscape (pseudo-fullscreen) |
+|---|---|
+| ![Portrait](portrait.png) | ![Landscape](landscape.png) |
+
 ## Gestures
 
 - **Horizontal drag** — seek, with a preview. Moving your finger up while
